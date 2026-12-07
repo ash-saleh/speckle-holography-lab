@@ -17,7 +17,7 @@
 !*.py
 !data/*/*.csv
 !data/*/*.md
-!report/*
+!*.typ
 
 # Optional: uncomment to track saved figures too
 # !plots/*.png
